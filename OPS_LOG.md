@@ -21,4 +21,5 @@
 [2025-02-24 19:56 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-03-02 01:02 -0800] chore: tighten commit message length enforcement
 [2025-03-02 01:03 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
+[2025-03-02 02:46 -0800] rule(deps): cap transitive npm dependencies at 5
 ```
