@@ -29,4 +29,5 @@
 [2025-03-03 23:08 -0800] chore: tighten commit message length enforcement
 [2025-03-05 22:14 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-03-06 17:39 -0800] rule(deps): cap transitive npm dependencies at 5
+[2025-03-09 03:18 -0800] test(linter): assert exit code 1 on bloated package.json
 ```
