@@ -33,4 +33,5 @@
 [2025-03-09 15:20 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-03-09 19:47 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-03-19 02:21 -0800] chore: tighten commit message length enforcement
+[2025-03-25 02:13 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 ```
