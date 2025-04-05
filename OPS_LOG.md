@@ -40,4 +40,5 @@
 [2025-03-25 15:46 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-03-27 02:55 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-03-27 17:23 -0800] rule(deps): cap transitive npm dependencies at 5
+[2025-04-05 15:23 -0800] fix(ci): fail closed when lockfile is tampered with
 ```
