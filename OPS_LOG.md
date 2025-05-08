@@ -51,4 +51,5 @@
 [2025-05-02 01:30 -0800] chore: tighten commit message length enforcement
 [2025-05-05 03:31 -0800] chore: tighten commit message length enforcement
 [2025-05-05 21:08 -0800] chore: tighten commit message length enforcement
+[2025-05-08 14:27 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 ```
