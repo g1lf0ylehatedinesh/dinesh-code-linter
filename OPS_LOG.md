@@ -57,4 +57,5 @@
 [2025-05-21 01:32 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2025-05-21 15:07 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-05-21 19:02 -0800] fix(ci): fail closed when lockfile is tampered with
+[2025-05-21 22:53 -0800] rule(deps): cap transitive npm dependencies at 5
 ```
