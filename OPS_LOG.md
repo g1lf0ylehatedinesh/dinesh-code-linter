@@ -64,4 +64,5 @@
 [2025-06-09 00:00 -0800] chore: tighten commit message length enforcement
 [2025-06-09 02:08 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-06-09 02:30 -0800] rule(deps): cap transitive npm dependencies at 5
+[2025-06-09 15:06 -0800] fix(ci): fail closed when lockfile is tampered with
 ```
