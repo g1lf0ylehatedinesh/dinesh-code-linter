@@ -84,4 +84,5 @@
 [2025-08-01 16:13 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2025-08-01 19:47 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-08-01 23:00 -0800] fix(ci): fail closed when lockfile is tampered with
+[2025-08-05 16:40 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 ```
