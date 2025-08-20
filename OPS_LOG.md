@@ -94,4 +94,5 @@
 [2025-08-16 22:33 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-08-18 14:15 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-08-19 19:17 -0800] test(linter): assert exit code 1 on bloated package.json
+[2025-08-19 21:50 -0800] test(linter): assert exit code 1 on bloated package.json
 ```
