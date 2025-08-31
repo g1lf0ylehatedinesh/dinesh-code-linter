@@ -97,4 +97,5 @@
 [2025-08-19 21:50 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-08-22 20:15 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-08-30 15:06 -0800] chore: tighten commit message length enforcement
+[2025-08-31 00:27 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 ```
