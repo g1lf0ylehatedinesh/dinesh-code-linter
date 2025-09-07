@@ -101,4 +101,5 @@
 [2025-09-01 15:38 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-09-03 02:16 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-09-03 14:00 -0800] chore: tighten commit message length enforcement
+[2025-09-06 19:23 -0800] fix(ci): fail closed when lockfile is tampered with
 ```
