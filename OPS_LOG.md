@@ -110,4 +110,5 @@
 [2025-10-05 01:14 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-10-13 00:32 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-10-13 02:30 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
+[2025-10-13 15:01 -0800] chore: tighten commit message length enforcement
 ```
