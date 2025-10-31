@@ -117,4 +117,5 @@
 [2025-10-14 23:10 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-10-24 16:25 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2025-10-31 02:13 -0800] rule(deps): cap transitive npm dependencies at 5
+[2025-10-31 14:48 -0800] test(linter): assert exit code 1 on bloated package.json
 ```
