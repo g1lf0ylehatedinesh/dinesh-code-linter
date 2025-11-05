@@ -119,4 +119,5 @@
 [2025-10-31 02:13 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-10-31 14:48 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-11-04 16:35 -0800] test(linter): assert exit code 1 on bloated package.json
+[2025-11-04 16:43 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 ```
