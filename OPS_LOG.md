@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-02-16 00:32 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-02-16 16:07 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2025-02-20 01:45 -0800] chore: tighten commit message length enforcement
 [2025-02-20 03:49 -0800] test(linter): assert exit code 1 on bloated package.json
@@ -121,4 +120,5 @@
 [2025-12-05 22:28 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-12-05 22:58 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-12-14 14:58 -0800] fix(ci): fail closed when lockfile is tampered with
+[2025-12-17 03:35 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 ```
