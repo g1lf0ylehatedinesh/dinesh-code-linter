@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-02-20 23:23 -0800] chore: tighten commit message length enforcement
 [2025-02-24 00:48 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2025-02-24 16:56 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-02-24 19:56 -0800] rule(deps): cap transitive npm dependencies at 5
@@ -121,4 +120,5 @@
 [2025-12-18 14:44 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-12-18 15:27 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-12-22 03:02 -0800] rule(deps): cap transitive npm dependencies at 5
+[2025-12-22 17:35 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 ```
