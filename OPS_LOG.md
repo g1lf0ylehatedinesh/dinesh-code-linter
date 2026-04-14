@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-05-05 21:08 -0800] chore: tighten commit message length enforcement
 [2025-05-08 14:27 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2025-05-08 21:38 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2025-05-08 23:08 -0800] chore: tighten commit message length enforcement
@@ -121,4 +120,5 @@
 [2026-04-02 15:18 -0800] chore: tighten commit message length enforcement
 [2026-04-07 03:20 -0800] chore: tighten commit message length enforcement
 [2026-04-10 15:33 -0800] fix(ci): fail closed when lockfile is tampered with
+[2026-04-13 20:20 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 ```
