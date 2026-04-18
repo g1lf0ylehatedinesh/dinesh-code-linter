@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-05-21 22:53 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-05-24 01:14 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-06-05 23:11 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-06-06 00:35 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
@@ -121,4 +120,5 @@
 [2026-04-16 19:38 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2026-04-16 21:34 -0800] test(linter): assert exit code 1 on bloated package.json
 [2026-04-17 15:34 -0800] rule(deps): cap transitive npm dependencies at 5
+[2026-04-17 23:04 -0800] test(linter): assert exit code 1 on bloated package.json
 ```
