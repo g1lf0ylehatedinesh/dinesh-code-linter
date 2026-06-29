@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-08-16 22:04 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-08-16 22:33 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-08-18 14:15 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-08-19 19:17 -0800] test(linter): assert exit code 1 on bloated package.json
@@ -121,4 +120,5 @@
 [2026-06-18 02:55 -0800] fix(ci): fail closed when lockfile is tampered with
 [2026-06-23 17:10 -0800] rule(deps): cap transitive npm dependencies at 5
 [2026-06-24 03:00 -0800] fix(ci): fail closed when lockfile is tampered with
+[2026-06-29 02:33 -0800] rule(deps): cap transitive npm dependencies at 5
 ```
