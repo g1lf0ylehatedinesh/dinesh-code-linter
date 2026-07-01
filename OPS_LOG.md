@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-08-19 19:17 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-08-19 21:50 -0800] test(linter): assert exit code 1 on bloated package.json
 [2025-08-22 20:15 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-08-30 15:06 -0800] chore: tighten commit message length enforcement
@@ -121,4 +120,5 @@
 [2026-06-29 02:33 -0800] rule(deps): cap transitive npm dependencies at 5
 [2026-06-29 15:40 -0800] test(linter): assert exit code 1 on bloated package.json
 [2026-06-29 16:53 -0800] rule(deps): cap transitive npm dependencies at 5
+[2026-06-30 23:36 -0800] fix(ci): fail closed when lockfile is tampered with
 ```
