@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-09-22 15:24 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-09-22 20:40 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2025-10-05 01:14 -0800] fix(ci): fail closed when lockfile is tampered with
 [2025-10-13 00:32 -0800] fix(ci): fail closed when lockfile is tampered with
@@ -121,4 +120,5 @@
 [2026-07-28 22:20 -0800] chore: tighten commit message length enforcement
 [2026-07-28 22:56 -0800] chore: tighten commit message length enforcement
 [2026-08-01 14:27 -0800] rule(deps): cap transitive npm dependencies at 5
+[2026-08-01 14:45 -0800] test(linter): assert exit code 1 on bloated package.json
 ```
