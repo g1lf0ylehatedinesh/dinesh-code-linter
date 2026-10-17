@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2025-12-22 03:02 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-12-22 17:35 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2025-12-22 21:55 -0800] rule(deps): cap transitive npm dependencies at 5
 [2025-12-26 00:44 -0800] fix(ci): fail closed when lockfile is tampered with
@@ -121,4 +120,5 @@
 [2026-10-15 19:53 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2026-10-17 01:41 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2026-10-17 03:53 -0800] rule(deps): cap transitive npm dependencies at 5
+[2026-10-17 15:16 -0800] chore: tighten commit message length enforcement
 ```
