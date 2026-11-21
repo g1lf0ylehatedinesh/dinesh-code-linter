@@ -1,7 +1,6 @@
 # Operations & Maintenance Log
 
 ```log
-[2026-02-12 20:08 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2026-02-16 00:35 -0800] test(linter): assert exit code 1 on bloated package.json
 [2026-02-16 22:50 -0800] chore: tighten commit message length enforcement
 [2026-02-20 14:58 -0800] fix(ci): fail closed when lockfile is tampered with
@@ -121,4 +120,5 @@
 [2026-11-16 14:35 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2026-11-16 22:35 -0800] feat(gate): reject PRs referencing AbstractSingletonProxyFactoryBean
 [2026-11-20 16:54 -0800] test(linter): assert exit code 1 on bloated package.json
+[2026-11-20 19:35 -0800] test(linter): assert exit code 1 on bloated package.json
 ```
