@@ -1,0 +1,33 @@
+name: Son of Anton Auto-Responder
+on:
+  issues:
+    types: [opened]
+  pull_request:
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Judge incoming submission
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const isPR = Boolean(context.payload.pull_request);
+            const item = context.payload.pull_request || context.payload.issue;
+            const text = `${item.title || ''} ${item.body || ''}`.toLowerCase();
+            const triggers = ['aws', 'cloud', 'lambda', 'serverless', 'java', 'dinesh', 'npm'];
+            const hit = triggers.find((t) => text.includes(t));
+            const reply = hit
+              ? `[Son of Anton] Detected prohibited keyword "${hit}". Request automatically flagged as suboptimal human output. Read SECURITY.md and reconsider your career.`
+              : `[Son of Anton] Submission queued for bare-metal verification. If it imports bloat or resembles Dinesh's work, it will be terminated.`;
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: item.number,
+              body: reply,
+            });
